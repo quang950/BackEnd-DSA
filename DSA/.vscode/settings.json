@@ -1,0 +1,15 @@
+{
+  "files.exclude": {
+    "**/*.exe": true
+  },
+  "search.exclude": {
+    "**/*.exe": true
+  },
+  "files.associations": {
+    "ostream": "cpp",
+    "iostream": "cpp",
+    "codelearn": "cpp",
+    "dada": "cpp"
+  },
+  "C_Cpp.errorSquiggles": "disabled"
+}

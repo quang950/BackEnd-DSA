@@ -1,0 +1,98 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "AbstractionS.Main",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "main",
+      "request": "launch",
+      "mainClass": "b4OOP.main",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "code$Main",
+      "request": "launch",
+      "mainClass": "code$Main",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "CustomStringBuilder",
+      "request": "launch",
+      "mainClass": "buoi3.CustomStringBuilder",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "StringBuilder",
+      "request": "launch",
+      "mainClass": "buoi3.StringBuilder",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "javaCore",
+      "request": "launch",
+      "mainClass": "buoi2.javaCore",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "de.Main",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "main",
+      "request": "launch",
+      "mainClass": "de.main",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "buoi1.Main",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "JavaCore",
+      "request": "launch",
+      "mainClass": "Buoi_1.JavaCore",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Buoi_1.Main",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "JavaCore",
+      "request": "launch",
+      "mainClass": "buoi1.JavaCore",
+      "projectName": "JavaOOP_8edb81d8"
+    },
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "mainClass": "${file}"
+    }
+  ]
+}
